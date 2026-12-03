@@ -1,0 +1,1104 @@
+{
+ "meta": {
+  "title": "Perkenalan Yugtanara",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration": 61.75,
+  "audio": "audio/narasi.mp3",
+  "music": "audio/music/bed.mp3"
+ },
+ "scenes": [
+  {
+   "id": "s00_hook",
+   "start": 0,
+   "end": 3.1,
+   "mood": "tekanan",
+   "gear": "fast",
+   "textMode": "keyword_hero",
+   "words": [
+    {
+     "w": "Sampai",
+     "s": 0.03,
+     "e": 0.55
+    },
+    {
+     "w": "8",
+     "s": 0.55,
+     "e": 0.69,
+     "hero": true
+    },
+    {
+     "w": "jam",
+     "s": 0.69,
+     "e": 0.99,
+     "hero": true
+    },
+    {
+     "w": "itu",
+     "s": 0.99,
+     "e": 1.28
+    },
+    {
+     "w": "kadang",
+     "s": 1.28,
+     "e": 1.8
+    },
+    {
+     "w": "belum",
+     "s": 1.8,
+     "e": 2.24
+    },
+    {
+     "w": "jadi.",
+     "s": 2.24,
+     "e": 2.61
+    }
+   ],
+   "props": [
+    {
+     "id": "clock_spin",
+     "x": 820,
+     "y": 1230,
+     "scale": 1.7
+    }
+   ],
+   "figure": {
+    "pose": "head_down",
+    "x": 380,
+    "y": 1500,
+    "scale": 2.4
+   },
+   "textY": 30,
+   "sfx": [
+    {
+     "t": 0.5,
+     "name": "click_soft"
+    }
+   ]
+  },
+  {
+   "id": "s01_rewind",
+   "start": 3.1,
+   "end": 6.65,
+   "mood": "hangat",
+   "gear": "slow",
+   "textMode": "word_stack",
+   "words": [
+    {
+     "w": "Udah",
+     "s": 3.31,
+     "e": 3.61
+    },
+    {
+     "w": "lama",
+     "s": 3.61,
+     "e": 3.9
+    },
+    {
+     "w": "gak",
+     "s": 3.9,
+     "e": 4.13
+    },
+    {
+     "w": "bikin",
+     "s": 4.13,
+     "e": 4.49
+    },
+    {
+     "w": "konten,",
+     "s": 4.49,
+     "e": 4.9
+    },
+    {
+     "w": "bukan",
+     "s": 4.9,
+     "e": 5.25
+    },
+    {
+     "w": "faceless",
+     "s": 5.25,
+     "e": 5.77,
+     "check": "terdengar mirip \"faceless\"; cek kembali"
+    },
+    {
+     "w": "ya.",
+     "s": 5.77,
+     "e": 5.95
+    }
+   ],
+   "props": [
+    {
+     "id": "lamp",
+     "x": 150,
+     "y": 1500,
+     "scale": 1.4
+    },
+    {
+     "id": "window",
+     "x": 830,
+     "y": 1380,
+     "scale": 1.5
+    }
+   ],
+   "figure": {
+    "pose": "stand_look",
+    "x": 420,
+    "y": 1500,
+    "scale": 2.4
+   },
+   "textY": 28,
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "whoosh_soft"
+    }
+   ]
+  },
+  {
+   "id": "s02_pernah",
+   "start": 6.65,
+   "end": 11.45,
+   "mood": "hangat",
+   "gear": "slow",
+   "textMode": "word_stack",
+   "words": [
+    {
+     "w": "Aku",
+     "s": 6.96,
+     "e": 7.54
+    },
+    {
+     "w": "pernah",
+     "s": 7.54,
+     "e": 8.28
+    },
+    {
+     "w": "bikin",
+     "s": 8.28,
+     "e": 8.9
+    },
+    {
+     "w": "konten,",
+     "s": 8.9,
+     "e": 9.64
+    },
+    {
+     "w": "tapi",
+     "s": 9.64,
+     "e": 10.16
+    },
+    {
+     "w": "ya",
+     "s": 10.16,
+     "e": 10.48
+    },
+    {
+     "w": "konten",
+     "s": 10.48,
+     "e": 11.21
+    }
+   ],
+   "props": [
+    {
+     "id": "camera_tripod",
+     "x": 760,
+     "y": 1500,
+     "scale": 2.0
+    }
+   ],
+   "figure": {
+    "pose": "stand_look",
+    "x": 380,
+    "y": 1500,
+    "scale": 2.4
+   },
+   "textY": 28
+  },
+  {
+   "id": "s03_biasa",
+   "start": 11.45,
+   "end": 14.5,
+   "mood": "hangat",
+   "gear": "slow",
+   "textMode": "anchored_label",
+   "words": [
+    {
+     "w": "biasa,",
+     "s": 11.69,
+     "e": 11.96
+    },
+    {
+     "w": "talking",
+     "s": 11.96,
+     "e": 12.51
+    },
+    {
+     "w": "head",
+     "s": 12.51,
+     "e": 12.73
+    },
+    {
+     "w": "biasa",
+     "s": 12.73,
+     "e": 13.18
+    },
+    {
+     "w": "tanpa",
+     "s": 13.18,
+     "e": 13.45
+    },
+    {
+     "w": "editing",
+     "s": 13.45,
+     "e": 13.81
+    },
+    {
+     "w": "dan",
+     "s": 13.81,
+     "e": 13.98
+    },
+    {
+     "w": "kelemahan.",
+     "s": 13.98,
+     "e": 14.43,
+     "check": "kata ini kurang jelas; cek kembali"
+    }
+   ],
+   "props": [
+    {
+     "id": "empty_room",
+     "x": 540,
+     "y": 1500,
+     "scale": 1
+    },
+    {
+     "id": "camera_tripod",
+     "x": 800,
+     "y": 1500,
+     "scale": 1.6
+    }
+   ],
+   "figure": {
+    "pose": "stand_look",
+    "x": 230,
+    "y": 1500,
+    "scale": 1.5
+   },
+   "labelAt": {
+    "x": 700,
+    "y": 1080
+   }
+  },
+  {
+   "id": "s04_gak_bisa",
+   "start": 14.5,
+   "end": 19.18,
+   "mood": "tekanan",
+   "gear": "slow",
+   "textMode": "phrase_build",
+   "words": [
+    {
+     "w": "Karena",
+     "s": 14.56,
+     "e": 14.94
+    },
+    {
+     "w": "memang",
+     "s": 14.94,
+     "e": 15.31
+    },
+    {
+     "w": "aku",
+     "s": 15.31,
+     "e": 15.53
+    },
+    {
+     "w": "gak",
+     "s": 15.53,
+     "e": 15.74
+    },
+    {
+     "w": "bisa",
+     "s": 15.74,
+     "e": 16.01
+    },
+    {
+     "w": "nge-edit.",
+     "s": 16.01,
+     "e": 16.76
+    },
+    {
+     "w": "Kalau",
+     "s": 17.14,
+     "e": 17.41
+    },
+    {
+     "w": "belajar",
+     "s": 17.41,
+     "e": 17.76
+    },
+    {
+     "w": "nge-edit",
+     "s": 17.76,
+     "e": 18.16
+    },
+    {
+     "w": "tuh",
+     "s": 18.16,
+     "e": 18.33
+    },
+    {
+     "w": "",
+     "s": 18.33,
+     "e": 18.55,
+     "check": "ada satu kata tidak jelas di sini (mungkin \"gila\"); isi jika tahu"
+    },
+    {
+     "w": "lama",
+     "s": 18.55,
+     "e": 18.77
+    },
+    {
+     "w": "banget.",
+     "s": 18.77,
+     "e": 19.08
+    }
+   ],
+   "props": [
+    {
+     "id": "timeline_stack",
+     "x": 800,
+     "y": 1260,
+     "scale": 1.3
+    }
+   ],
+   "figure": {
+    "pose": "head_down",
+    "x": 380,
+    "y": 1500,
+    "scale": 2.4
+   },
+   "textY": 28,
+   "punches": [
+    15.53
+   ],
+   "sfx": [
+    {
+     "t": 0.98,
+     "name": "click_soft"
+    }
+   ]
+  },
+  {
+   "id": "s05_8jam",
+   "start": 19.18,
+   "end": 22.35,
+   "mood": "tekanan",
+   "gear": "fast",
+   "textMode": "keyword_hero",
+   "words": [
+    {
+     "w": "Sampai",
+     "s": 19.28,
+     "e": 19.8
+    },
+    {
+     "w": "8",
+     "s": 19.8,
+     "e": 19.94,
+     "hero": true
+    },
+    {
+     "w": "jam",
+     "s": 19.94,
+     "e": 20.24,
+     "hero": true
+    },
+    {
+     "w": "itu",
+     "s": 20.24,
+     "e": 20.53
+    },
+    {
+     "w": "kadang",
+     "s": 20.53,
+     "e": 21.05
+    },
+    {
+     "w": "belum",
+     "s": 21.05,
+     "e": 21.49
+    },
+    {
+     "w": "jadi.",
+     "s": 21.49,
+     "e": 21.86
+    }
+   ],
+   "props": [
+    {
+     "id": "clock_spin",
+     "x": 820,
+     "y": 1230,
+     "scale": 1.7
+    }
+   ],
+   "figure": {
+    "pose": "head_down",
+    "x": 380,
+    "y": 1500,
+    "scale": 2.4
+   },
+   "textY": 30,
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "whoosh_soft"
+    },
+    {
+     "t": 0.57,
+     "name": "click_soft"
+    }
+   ]
+  },
+  {
+   "id": "s06_2hari",
+   "start": 22.35,
+   "end": 25.45,
+   "mood": "tekanan",
+   "gear": "slow",
+   "textMode": "anchored_label",
+   "words": [
+    {
+     "w": "Sampai",
+     "s": 22.81,
+     "e": 23.26
+    },
+    {
+     "w": "2",
+     "s": 23.26,
+     "e": 23.39
+    },
+    {
+     "w": "hari",
+     "s": 23.39,
+     "e": 23.71
+    },
+    {
+     "w": "itu",
+     "s": 23.71,
+     "e": 23.96
+    },
+    {
+     "w": "kadang",
+     "s": 23.96,
+     "e": 24.41
+    },
+    {
+     "w": "belum",
+     "s": 24.41,
+     "e": 24.8
+    },
+    {
+     "w": "jadi",
+     "s": 24.8,
+     "e": 25.12
+    },
+    {
+     "w": "juga.",
+     "s": 25.12,
+     "e": 25.44
+    }
+   ],
+   "props": [
+    {
+     "id": "calendar",
+     "x": 830,
+     "y": 1150,
+     "scale": 1.4
+    }
+   ],
+   "figure": {
+    "pose": "sit_desk",
+    "x": 380,
+    "y": 1500,
+    "scale": 2.4
+   },
+   "labelAt": {
+    "x": 830,
+    "y": 640
+   }
+  },
+  {
+   "id": "s07_gak_maksimal",
+   "start": 25.45,
+   "end": 29.75,
+   "mood": "tekanan",
+   "gear": "slow",
+   "textMode": "word_stack",
+   "words": [
+    {
+     "w": "Jadi",
+     "s": 25.67,
+     "e": 26.02
+    },
+    {
+     "w": "pun",
+     "s": 26.02,
+     "e": 26.3
+    },
+    {
+     "w": "juga",
+     "s": 26.3,
+     "e": 26.78
+    },
+    {
+     "w": "gak",
+     "s": 26.78,
+     "e": 27.06,
+     "check": "kata \"gak\" ditebak (terdengar \"jadi pun juga maksimal\"); cek kembali"
+    },
+    {
+     "w": "maksimal.",
+     "s": 27.06,
+     "e": 27.87
+    },
+    {
+     "w": "Jadi",
+     "s": 27.87,
+     "e": 28.22
+    },
+    {
+     "w": "aku",
+     "s": 28.22,
+     "e": 28.5
+    },
+    {
+     "w": "bikin",
+     "s": 28.5,
+     "e": 29.17
+    }
+   ],
+   "props": [
+    {
+     "id": "tangle",
+     "x": 800,
+     "y": 1330,
+     "scale": 1.4
+    }
+   ],
+   "figure": {
+    "pose": "head_down",
+    "x": 360,
+    "y": 1500,
+    "scale": 2.2
+   },
+   "textY": 28
+  },
+  {
+   "id": "s08_gratisan",
+   "start": 29.75,
+   "end": 35.9,
+   "mood": "harapan",
+   "gear": "slow",
+   "textMode": "phrase_build",
+   "words": [
+    {
+     "w": "dari",
+     "s": 30.39,
+     "e": 30.77
+    },
+    {
+     "w": "gratisan,",
+     "s": 30.77,
+     "e": 31.44
+    },
+    {
+     "w": "AI",
+     "s": 31.44,
+     "e": 31.67
+    },
+    {
+     "w": "gratisan",
+     "s": 31.67,
+     "e": 32.34
+    },
+    {
+     "w": "juga,",
+     "s": 32.34,
+     "e": 32.72
+    },
+    {
+     "w": "dari",
+     "s": 32.87,
+     "e": 33.64
+    },
+    {
+     "w": "suara",
+     "s": 33.64,
+     "e": 34.57
+    },
+    {
+     "w": "aku",
+     "s": 34.57,
+     "e": 35.19
+    },
+    {
+     "w": "ini,",
+     "s": 35.19,
+     "e": 35.81
+    }
+   ],
+   "props": [
+    {
+     "id": "lamp",
+     "x": 70,
+     "y": 1500,
+     "scale": 1.5
+    },
+    {
+     "id": "geo_helper",
+     "x": 780,
+     "y": 1500,
+     "scale": 1.7
+    }
+   ],
+   "figure": {
+    "pose": "stand_look",
+    "x": 330,
+    "y": 1500,
+    "scale": 2.4
+   },
+   "textY": 28,
+   "sfx": [
+    {
+     "t": 0.0,
+     "name": "ting_soft"
+    }
+   ],
+   "punches": [
+    31.67
+   ]
+  },
+  {
+   "id": "s09_lempar",
+   "start": 35.9,
+   "end": 39.25,
+   "mood": "harapan",
+   "gear": "slow",
+   "textMode": "phrase_build",
+   "words": [
+    {
+     "w": "aku",
+     "s": 36.0,
+     "e": 36.26
+    },
+    {
+     "w": "lempar,",
+     "s": 36.26,
+     "e": 36.72
+    },
+    {
+     "w": "aku",
+     "s": 37.34,
+     "e": 37.63
+    },
+    {
+     "w": "suruh",
+     "s": 37.63,
+     "e": 38.06
+    },
+    {
+     "w": "AI-nya",
+     "s": 38.06,
+     "e": 38.56
+    },
+    {
+     "w": "analisa",
+     "s": 38.56,
+     "e": 39.14
+    }
+   ],
+   "props": [
+    {
+     "id": "soundwave",
+     "x": 700,
+     "y": 1120,
+     "scale": 1.2
+    },
+    {
+     "id": "geo_helper",
+     "x": 900,
+     "y": 1500,
+     "scale": 1.3
+    }
+   ],
+   "figure": {
+    "pose": "sit_desk",
+    "x": 300,
+    "y": 1500,
+    "scale": 2.4
+   },
+   "textY": 28
+  },
+  {
+   "id": "s10_rapi",
+   "start": 39.25,
+   "end": 42.95,
+   "mood": "harapan",
+   "gear": "slow",
+   "textMode": "phrase_build",
+   "words": [
+    {
+     "w": "dan",
+     "s": 39.36,
+     "e": 39.6
+    },
+    {
+     "w": "aku",
+     "s": 39.6,
+     "e": 39.83
+    },
+    {
+     "w": "suruh",
+     "s": 39.83,
+     "e": 40.18
+    },
+    {
+     "w": "editing",
+     "s": 40.18,
+     "e": 40.64
+    },
+    {
+     "w": "biar",
+     "s": 40.64,
+     "e": 40.93
+    },
+    {
+     "w": "lebih",
+     "s": 40.93,
+     "e": 41.4
+    },
+    {
+     "w": "pasnya",
+     "s": 41.4,
+     "e": 41.8
+    },
+    {
+     "w": "gimana",
+     "s": 41.8,
+     "e": 42.21
+    }
+   ],
+   "props": [
+    {
+     "id": "timeline_tidy",
+     "x": 790,
+     "y": 1400,
+     "scale": 1.3
+    },
+    {
+     "id": "geo_helper",
+     "x": 560,
+     "y": 1500,
+     "scale": 1.4
+    }
+   ],
+   "figure": {
+    "pose": "stand_look",
+    "x": 300,
+    "y": 1500,
+    "scale": 2.4
+   },
+   "textY": 28
+  },
+  {
+   "id": "s11_skill",
+   "start": 42.95,
+   "end": 47.05,
+   "mood": "harapan",
+   "gear": "slow",
+   "textMode": "word_stack",
+   "words": [
+    {
+     "w": "tetep",
+     "s": 43.6,
+     "e": 44.17
+    },
+    {
+     "w": "pakai",
+     "s": 44.17,
+     "e": 44.58
+    },
+    {
+     "w": "skill",
+     "s": 44.58,
+     "e": 45.0
+    },
+    {
+     "w": "atau",
+     "s": 45.0,
+     "e": 45.53
+    },
+    {
+     "w": "prompt",
+     "s": 45.53,
+     "e": 46.02
+    },
+    {
+     "w": "yang",
+     "s": 46.02,
+     "e": 46.36
+    },
+    {
+     "w": "bagus",
+     "s": 46.36,
+     "e": 46.78
+    }
+   ],
+   "props": [
+    {
+     "id": "notebook",
+     "x": 780,
+     "y": 1450,
+     "scale": 1.7
+    }
+   ],
+   "figure": {
+    "pose": "stand_look",
+    "x": 330,
+    "y": 1500,
+    "scale": 2.4
+   },
+   "textY": 28
+  },
+  {
+   "id": "s12_belajar",
+   "start": 47.05,
+   "end": 51.45,
+   "mood": "tenang",
+   "gear": "slow",
+   "textMode": "reflect_italic",
+   "words": [
+    {
+     "w": "Meskipun",
+     "s": 47.35,
+     "e": 48.26
+    },
+    {
+     "w": "aku",
+     "s": 48.26,
+     "e": 48.66
+    },
+    {
+     "w": "masih",
+     "s": 48.66,
+     "e": 49.26
+    },
+    {
+     "w": "belajar,",
+     "s": 49.26,
+     "e": 50.07
+    },
+    {
+     "w": "semoga",
+     "s": 50.07,
+     "e": 50.77
+    },
+    {
+     "w": "jadi.",
+     "s": 50.77,
+     "e": 51.28
+    }
+   ],
+   "props": [
+    {
+     "id": "path_hills",
+     "x": 540,
+     "y": 1500,
+     "scale": 1
+    }
+   ],
+   "figure": {
+    "pose": "walk",
+    "x": 420,
+    "y": 1500,
+    "scale": 2.2
+   },
+   "textY": 26
+  },
+  {
+   "id": "s13_yugtanara",
+   "start": 51.45,
+   "end": 55.45,
+   "mood": "tenang",
+   "gear": "slow",
+   "textMode": "keyword_hero",
+   "words": [
+    {
+     "w": "Dan",
+     "s": 51.56,
+     "e": 51.75
+    },
+    {
+     "w": "ini",
+     "s": 51.75,
+     "e": 51.93
+    },
+    {
+     "w": "ke",
+     "s": 51.93,
+     "e": 52.06
+    },
+    {
+     "w": "depannya",
+     "s": 52.06,
+     "e": 52.47
+    },
+    {
+     "w": "aku",
+     "s": 52.47,
+     "e": 52.66
+    },
+    {
+     "w": "pengen",
+     "s": 52.66,
+     "e": 52.97
+    },
+    {
+     "w": "bikin",
+     "s": 52.97,
+     "e": 53.25
+    },
+    {
+     "w": "storytelling",
+     "s": 53.25,
+     "e": 54.28
+    },
+    {
+     "w": "di",
+     "s": 54.28,
+     "e": 54.41
+    },
+    {
+     "w": "akun",
+     "s": 54.41,
+     "e": 54.64
+    },
+    {
+     "w": "ini",
+     "s": 54.64,
+     "e": 54.82
+    },
+    {
+     "w": "Yugtanara.",
+     "s": 54.82,
+     "e": 55.28,
+     "hero": true
+    }
+   ],
+   "props": [
+    {
+     "id": "horizon",
+     "x": 540,
+     "y": 1500,
+     "scale": 1
+    }
+   ],
+   "figure": {
+    "pose": "look_up",
+    "x": 540,
+    "y": 1500,
+    "scale": 2.2
+   },
+   "textY": 32,
+   "sfx": [
+    {
+     "t": 3.32,
+     "name": "ting_soft"
+    }
+   ],
+   "punches": [
+    3.37
+   ]
+  },
+  {
+   "id": "s14_penutup",
+   "start": 55.45,
+   "end": 61.75,
+   "mood": "tenang",
+   "gear": "slow",
+   "textMode": "reflect_italic",
+   "words": [
+    {
+     "w": "Jadi",
+     "s": 55.64,
+     "e": 56.31
+    },
+    {
+     "w": "buat",
+     "s": 56.31,
+     "e": 56.6
+    },
+    {
+     "w": "kalian",
+     "s": 56.6,
+     "e": 57.01
+    },
+    {
+     "w": "yang",
+     "s": 57.72,
+     "e": 57.96
+    },
+    {
+     "w": "mau",
+     "s": 57.96,
+     "e": 58.16
+    },
+    {
+     "w": "bantu",
+     "s": 58.16,
+     "e": 58.44,
+     "check": "kata ini kurang jelas; cek kembali"
+    },
+    {
+     "w": "untuk",
+     "s": 58.44,
+     "e": 58.73
+    },
+    {
+     "w": "follow.",
+     "s": 58.73,
+     "e": 59.07
+    },
+    {
+     "w": "Terima",
+     "s": 59.49,
+     "e": 59.83
+    },
+    {
+     "w": "kasih.",
+     "s": 59.83,
+     "e": 60.11
+    }
+   ],
+   "props": [
+    {
+     "id": "horizon",
+     "x": 540,
+     "y": 1500,
+     "scale": 1
+    }
+   ],
+   "figure": {
+    "pose": "stand_look",
+    "x": 540,
+    "y": 1500,
+    "scale": 1.8
+   },
+   "textY": 24,
+   "brand": true
+  }
+ ]
+}
